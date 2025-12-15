@@ -10,7 +10,7 @@ class demo1 extends demo {
         System.out.println("Abstract class and method");
     }
     void show(){
-        System.out.println("Welcome java");
+        System.out.println("Welcome java full stack");
     }
 }
 public class Abstract1 {
